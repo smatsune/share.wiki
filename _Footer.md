@@ -1,1 +1,1 @@
-![HOME](https://github.com/smatsune/share/wiki)
+[HOME](https://github.com/smatsune/share/wiki)
